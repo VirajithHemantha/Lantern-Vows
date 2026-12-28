@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+.vercel
+
+rsvp-local.json
+
+# originals and older designs: kept locally
+_concert-archive/
+_garden-version/
+public/new/
+public/pre/
+public/Paradise in Bolgoda Sunset Wedding Dock.png
