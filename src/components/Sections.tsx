@@ -363,7 +363,10 @@ export function Farewell() {
           <p className="soft">Thank You for Being Part of Our Journey</p>
           <Names />
           <p className="date">{WEDDING.dateText}</p>
-          <a className="credit" href={WEDDING.songCredit.url} target="_blank" rel="noreferrer">{WEDDING.songCredit.text}</a>
+          <footer className="foot">
+            <p>Want a beautiful wedding website like this? Create yours with <a href="https://wa.me/94707819074" target="_blank" rel="noreferrer">invitemint</a></p>
+            <a className="credit" href={WEDDING.songCredit.url} target="_blank" rel="noreferrer">{WEDDING.songCredit.text}</a>
+          </footer>
         </div>
       </div>
     </section>

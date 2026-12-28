@@ -13,7 +13,7 @@ export const WEDDING = {
   opening: { tall: ['Wedding', 'Invitation'], wide: ['Wedding Invitation'] },
 
   /** Background song (public/media/song.m4a). Its licence asks for this credit; replace both together. */
-  songCredit: { text: 'Music: “Stay (for this Moment)” by unreal_dm feat. Snowflake, CC BY 3.0', url: 'https://ccmixter.org/files/unreal_dm/30909' },
+  songCredit: { text: '♪ Stay (for this Moment) · unreal_dm ft. Snowflake · CC BY 3.0', url: 'https://ccmixter.org/files/unreal_dm/30909' },
 
   /** Countdown target, Sri Lanka time (+05:30) */
   startsAt: '2027-11-20T16:00:00+05:30',
